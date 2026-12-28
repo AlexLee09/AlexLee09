@@ -1,29 +1,24 @@
-### Hi there 👋
-
-**AlexLee09/AlexLee09** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-- 🔭 I’m currently working on ChessCoachAI and ExamonAI
-- 🌱 I’m currently learning Numpy, Pandas, Matplotlib and Seaborn alongside web and LLMs
-- 👯 I’m looking to collaborate on various projects 
-- 🤔 I’m looking for help use coding to help others
-- 💬 My main hobbies are Chess, Math, Drums and Sports
-- 😄 Pronouns: He/Him
-
-<p align="center">
-  <a href="https://github.com/AlexLee09">
-    <img height="165em" src="https://github-readme-stats.vercel.app/api?username=AlexLee09&include_all_commits" />
-  </a>
-  <a href="https://github.com/AlexLee09">
-    <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlexLee09&langs_count=8" /> 
-  </a>
-</p>
-<p align="center">
-    <a href="https://github.com/AlexLee09">
-    <img height="165em" src="https://streak-stats.demolab.com?user=AlexLee09&theme=dracula&card_width=550" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/AlexLee09"><img title="Alex's Contribution Graph" alt="Alex's Contribution Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=AlexLee09" /></a>
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/cat-still.svg">
+  <img src="./assets/cat.svg" width="100%" alt="My cat lying next to the name Alex. He looks around, blinks and dozes off">
+</picture>
 </p>
 
-[![My Skills](https://skillicons.dev/icons?i=nodejs,express,ts,js,nextjs,mongodb,py,,aws,html,css,react,tailwind,github,tensorflow,vscode,ai,ps,cpp&perline=16)](https://github.com/antoinekllee)
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/year-phone.svg">
+  <img src="./assets/year.svg" width="100%" alt="My GitHub contributions, week by week and day by day">
+</picture>
+</p>
+
+<p>
+<img src="./assets/streak.svg" width="50%" alt="How many days in a row I have coded"><img src="./assets/weekdays.svg" width="50%" alt="My average contributions for each day of the week">
+</p>
+
+<p>
+<a href="https://www.examon.ai"><img src="./assets/examon.svg" width="50%" alt="Examon, exam practice for IB students, used by 60K+ of them"></a><a href="https://www.thelinkproject.org"><img src="./assets/link.svg" width="50%" alt="The LINK Project, free English lessons for migrant workers in Singapore"></a></p>
+
+<p>
+<a href="https://www.linkedin.com/in/alexandre-lee-a91210231/"><img src="./assets/linkedin.svg" width="50%" alt="LinkedIn"></a><a href="https://www.instagram.com/aalexandre.lee/"><img src="./assets/instagram.svg" width="50%" alt="Instagram, 23K+ followers"></a>
+</p>
