@@ -20,5 +20,12 @@
 <a href="https://www.examon.ai"><img src="./assets/examon.svg" width="50%" alt="Examon, exam practice for IB students, used by 60K+ of them"></a><a href="https://www.thelinkproject.org"><img src="./assets/link.svg" width="50%" alt="The LINK Project, free English lessons for migrant workers in Singapore"></a></p>
 
 <p>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/stack-phone.svg">
+  <img src="./assets/stack.svg" width="100%" alt="What I build with: Python, TypeScript, JavaScript, HTML, CSS, React, React Native, Next.js, Tailwind, Node.js, Express, Flask, MongoDB, Supabase, Postgres, AWS, Vercel, NumPy, pandas, scikit-learn, Colab, Claude Code, Cursor, VS Code, GitHub, Apps Script, Illustrator, Photoshop">
+</picture>
+</p>
+
+<p>
 <a href="https://www.linkedin.com/in/alexandre-lee-a91210231/"><img src="./assets/linkedin.svg" width="50%" alt="LinkedIn"></a><a href="https://www.instagram.com/aalexandre.lee/"><img src="./assets/instagram.svg" width="50%" alt="Instagram, 23K+ followers"></a>
 </p>
